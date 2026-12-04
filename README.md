@@ -11,7 +11,7 @@ Juego de navegador en el que tu misión es **destruir ordenadores** de la forma 
 ## 🕹️ Controles
 
 - **Clic del ratón**: golpear / destruir
-- *(añade aquí otros controles si los tienes)*
+- moverse con el mouse para poder hacer clic 
 
 ## ✨ Características
 
